@@ -473,7 +473,8 @@ export default function AdminSettingsPage() {
           </div>
           <p className="mt-2 text-xs text-muted-foreground">
             Customers pay by JazzCash Send Money to this number, then submit their TID / TrxID. Leave both fields
-            empty to hide JazzCash and show only Cash on Delivery.
+            empty to hide JazzCash. Cash on Delivery is offered in Karachi only, so customers in other cities
+            could not check out.
           </p>
           <div className="mt-4 space-y-3">
             {[

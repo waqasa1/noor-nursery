@@ -116,6 +116,8 @@ awaiting_payment → payment_review → paid → processing → ...
 
 ### COD workflow
 
+COD is available for Karachi deliveries only.
+
 1. Order created as `unpaid` / `pending`
 2. Process and ship normally
 3. Mark `paymentStatus: paid` when courier collects payment (optional, for revenue tracking)

@@ -232,7 +232,7 @@ export function Trust() {
     {
       icon: Truck,
       title: "Reliable Delivery",
-      body: "Nationwide delivery across 50+ cities with Cash on Delivery and live arrival guarantee.",
+      body: "Nationwide delivery across 50+ cities with live arrival guarantee. Cash on Delivery in Karachi.",
       urdu: "قابل اعتماد ترسیل",
     },
     {

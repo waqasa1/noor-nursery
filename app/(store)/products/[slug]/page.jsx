@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
   const description =
     product.seoDescription ||
     product.shortDescriptionEn ||
-    `Buy ${product.nameEn} online from Noor Nursery Pakistan. COD and JazzCash available.`;
+    `Buy ${product.nameEn} online from Noor Nursery Pakistan. JazzCash available, plus COD in Karachi.`;
   const image = product.featuredImage || product.images?.[0] || DEFAULT_OG_IMAGE;
   const path = `/products/${slug}`;
 

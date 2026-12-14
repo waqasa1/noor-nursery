@@ -12,6 +12,7 @@ import {
   toCheckoutCartItem,
   validateCheckoutForm,
 } from "@/lib/validation/checkout";
+import { isCodCity } from "@/lib/payments/methods";
 import { cartLineKey, isBundleLine } from "@/lib/cart/line-key";
 import {
   CheckoutCitySelect,
@@ -170,6 +171,12 @@ export default function CheckoutPage() {
     }
   };
 
+  const codAllowed = isCodCity(form.city);
+  const cityMethods = paymentMethods.filter((m) => m.id !== "cod" || codAllowed);
+  const selectedMethod = cityMethods.some((m) => m.id === form.paymentMethod)
+    ? form.paymentMethod
+    : cityMethods[0]?.id || "";
+
   const update = (field, value) => {
     setForm((f) => ({ ...f, [field]: value }));
     setFieldErrors((prev) => {
@@ -213,7 +220,7 @@ export default function CheckoutPage() {
       scrollToFirstError(errors);
       return;
     }
-    const formForSubmit = { ...form, city: resolvedCity };
+    const formForSubmit = { ...form, city: resolvedCity, paymentMethod: selectedMethod };
     if (form.city !== resolvedCity) {
       setForm((f) => ({ ...f, city: resolvedCity }));
     }
@@ -431,22 +438,22 @@ export default function CheckoutPage() {
             <section className="rounded-3xl border bg-card p-6 shadow-sm sm:p-8">
               <h2 className="font-display text-xl font-bold text-foreground">3. Payment Method</h2>
               <div className="mt-6 space-y-3" role="radiogroup" aria-label="Payment method">
-                {paymentMethods.map((m) => (
+                {cityMethods.map((m) => (
                   <label
                     key={m.id}
                     className={`flex cursor-pointer items-center gap-4 rounded-2xl border p-4 transition-all ${
-                      form.paymentMethod === m.id ? "border-secondary bg-surface-low shadow-sm" : "hover:border-primary/30"
+                      selectedMethod === m.id ? "border-secondary bg-surface-low shadow-sm" : "hover:border-primary/30"
                     }`}
                   >
-                    <div className={`flex h-5 w-5 items-center justify-center rounded-full border ${form.paymentMethod === m.id ? "border-secondary" : "border-muted-foreground"}`}>
-                      {form.paymentMethod === m.id && <div className="h-2.5 w-2.5 rounded-full bg-secondary" />}
+                    <div className={`flex h-5 w-5 items-center justify-center rounded-full border ${selectedMethod === m.id ? "border-secondary" : "border-muted-foreground"}`}>
+                      {selectedMethod === m.id && <div className="h-2.5 w-2.5 rounded-full bg-secondary" />}
                     </div>
                     <input
                       type="radio"
                       name="paymentMethod"
                       value={m.id}
                       autoComplete="off"
-                      checked={form.paymentMethod === m.id}
+                      checked={selectedMethod === m.id}
                       onChange={() => update("paymentMethod", m.id)}
                       className="hidden"
                     />
@@ -457,12 +464,12 @@ export default function CheckoutPage() {
                   </label>
                 ))}
               </div>
-              {form.paymentMethod === "cod" && (
+              {selectedMethod === "cod" && (
                 <p className="mt-4 rounded-xl bg-surface-low p-4 text-sm text-muted-foreground">
                   Pay the courier in cash when your plants arrive. We may call or WhatsApp to confirm before dispatch.
                 </p>
               )}
-              {form.paymentMethod === "jazzcash" && (
+              {selectedMethod === "jazzcash" && (
                 <div className="mt-4 rounded-2xl border border-secondary/40 bg-surface-low p-4 sm:p-5">
                   <p className="text-sm font-bold text-foreground">Send money first — we ship after verifying it</p>
                   <div className="mt-3 space-y-2 rounded-xl border bg-card p-4 text-sm">
@@ -496,6 +503,13 @@ export default function CheckoutPage() {
                     </li>
                   </ol>
                 </div>
+              )}
+              {!codAllowed && (
+                <p className="mt-4 text-sm text-muted-foreground">
+                  {cityMethods.length > 0
+                    ? "Cash on Delivery is available in Karachi only."
+                    : "Online payment is currently unavailable for your city. Please contact us to place your order."}
+                </p>
               )}
               <FieldError message={fieldErrors.paymentMethod} />
             </section>
@@ -616,13 +630,13 @@ export default function CheckoutPage() {
 
                 <button
                   type="submit"
-                  disabled={submitting || !cartValid}
+                  disabled={submitting || !cartValid || !selectedMethod}
                   aria-live="polite"
                   className="mt-6 w-full rounded-full bg-primary py-4 font-bold text-primary-foreground transition hover:bg-forest disabled:pointer-events-none disabled:opacity-70"
                 >
                   {submitting
                     ? "Placing order…"
-                    : form.paymentMethod === "cod"
+                    : selectedMethod === "cod"
                       ? "Place COD Order"
                       : "Place Order & Get JazzCash Details"}
                 </button>

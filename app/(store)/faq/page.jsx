@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata = pageMetadata({
   title: "Plant Finder & FAQ",
   description:
-    "Find the right plant for your space, then browse FAQs on delivery, JazzCash, COD, and plant care for Pakistani homes.",
+    "Find the right plant for your space, then browse FAQs on delivery, JazzCash, COD in Karachi, and plant care for Pakistani homes.",
   path: "/faq",
 });
 

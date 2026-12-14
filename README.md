@@ -1,6 +1,6 @@
 # Noor Nursery — E-Commerce Platform
 
-Plant nursery e-commerce for Pakistan. Next.js 15 App Router, MongoDB, bilingual (English + Urdu) storefront, COD + manual JazzCash checkout.
+Plant nursery e-commerce for Pakistan. Next.js 15 App Router, MongoDB, bilingual (English + Urdu) storefront, manual JazzCash checkout + COD in Karachi.
 
 ## Tech Stack
 
@@ -11,7 +11,7 @@ Plant nursery e-commerce for Pakistan. Next.js 15 App Router, MongoDB, bilingual
 - **Email:** Resend (transactional)
 - **Validation:** Zod
 - **Cart:** Zustand (client) + server validation at checkout
-- **Payments:** Cash on Delivery + JazzCash Send Money (manual TID)
+- **Payments:** JazzCash Send Money (manual TID) + Cash on Delivery (Karachi only)
 - **Images:** Cloudinary (admin uploads)
 - **Tests:** Vitest
 
@@ -62,7 +62,7 @@ npm test
 
 Checkout methods:
 
-- **COD** — always available
+- **COD** — Karachi only
 - **JazzCash** — manual Send Money + TID; configure wallet in **Admin → Settings** (or `JAZZCASH_ACCOUNT_*` env)
 
 Details: [PAYMENT_INTEGRATION.md](./PAYMENT_INTEGRATION.md)

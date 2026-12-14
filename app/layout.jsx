@@ -33,7 +33,7 @@ const env = getEnv();
 
 const siteTitle = "Noor Nursery — Buy Live Plants Online in Pakistan";
 const siteDescription =
-  "Noor Nursery, the name of customer trust. Quality you can trust, service you deserve! Shop 200+ acclimatized plants with 48-hour live arrival guarantee, COD, JazzCash and nationwide delivery.";
+  "Noor Nursery, the name of customer trust. Quality you can trust, service you deserve! Shop 200+ acclimatized plants with 48-hour live arrival guarantee, JazzCash, COD in Karachi and nationwide delivery.";
 
 export const metadata = {
   metadataBase: new URL(env.NEXT_PUBLIC_APP_URL),
@@ -52,7 +52,7 @@ export const metadata = {
     "Noor Nursery",
     "live plants Karachi",
     "indoor plants delivery",
-    "COD plants Pakistan",
+    "COD plants Karachi",
     "JazzCash nursery",
   ],
   alternates: { canonical: "/" },
@@ -62,7 +62,7 @@ export const metadata = {
     siteName: "Noor Nursery",
     title: siteTitle,
     description:
-      "200+ pest-free, acclimatized plants shipped in shock-resistant crates to Lahore, Karachi, Islamabad & 50+ cities. COD and JazzCash available.",
+      "200+ pest-free, acclimatized plants shipped in shock-resistant crates to Lahore, Karachi, Islamabad & 50+ cities. JazzCash available, plus COD in Karachi.",
     url: "/",
     images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: "Noor Nursery plants" }],
   },

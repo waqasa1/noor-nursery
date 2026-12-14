@@ -173,8 +173,8 @@ export function Hero() {
             {
               icon: Banknote,
               title: "COD & JazzCash",
-              urdu: "کیش آن ڈیلیوری اور جاز کیش",
-              sub: "Pay courier or send via JazzCash",
+              urdu: "جاز کیش، اور کراچی میں کیش آن ڈیلیوری",
+              sub: "JazzCash everywhere, COD in Karachi",
             },
           ].map((f) => (
             <div key={f.title} className="flex items-start gap-3">

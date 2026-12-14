@@ -49,7 +49,7 @@ export default async function TermsPage() {
       </p>
       <h2>Payment</h2>
       <p>
-        We accept Cash on Delivery and JazzCash. JazzCash is a manual Send Money transfer: you send the order total
+        We accept JazzCash in all cities and Cash on Delivery in Karachi only. JazzCash is a manual Send Money transfer: you send the order total
         from your JazzCash app, submit the TID / TrxID on your order page, and we ship only after we verify that
         transfer in our own JazzCash account. We never ask for your JazzCash PIN or OTP.
       </p>

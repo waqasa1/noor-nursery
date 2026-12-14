@@ -28,7 +28,7 @@ const PILLARS = [
   {
     icon: Truck,
     title: "Nationwide delivery",
-    body: "Karachi-based fulfilment, plus COD and JazzCash across 50+ cities.",
+    body: "Karachi-based fulfilment, JazzCash across 50+ cities and COD in Karachi.",
   },
   {
     icon: Leaf,

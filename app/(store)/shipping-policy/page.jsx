@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const metadata = pageMetadata({
   title: "Shipping Policy",
   description:
-    "Noor Nursery delivery across Pakistan, free shipping threshold, 48-hour live plant guarantee, COD and JazzCash.",
+    "Noor Nursery delivery across Pakistan, free shipping threshold, 48-hour live plant guarantee, JazzCash and COD in Karachi.",
   path: "/shipping-policy",
 });
 
@@ -67,7 +67,7 @@ export default async function ShippingPolicyPage() {
 
       <h2>Payments &amp; dispatch</h2>
       <p>
-        Cash on Delivery: pay the courier when your parcel arrives. JazzCash: send the exact total via JazzCash Send
+        Cash on Delivery (Karachi only): pay the courier when your parcel arrives. Orders to other cities are paid online. JazzCash: send the exact total via JazzCash Send
         Money, submit your TID / TrxID on the order page, and we dispatch after we verify the transfer in our JazzCash
         account.
       </p>

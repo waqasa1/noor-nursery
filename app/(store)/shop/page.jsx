@@ -28,7 +28,7 @@ export async function generateMetadata({ searchParams }) {
 
   const title =
     heading === "All Products" ? "Shop Plants Online in Pakistan" : heading;
-  const description = `Browse ${heading.toLowerCase()} — ${noun} in Small, Medium and Large sizes with nationwide delivery across Pakistan. COD and JazzCash.`;
+  const description = `Browse ${heading.toLowerCase()} — ${noun} in Small, Medium and Large sizes with nationwide delivery across Pakistan. JazzCash, plus COD in Karachi.`;
 
   return {
     title,

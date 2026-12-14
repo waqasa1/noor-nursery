@@ -15,7 +15,7 @@ export async function generateMetadata({ params }) {
   const title = bundle.nameEn;
   const description =
     bundle.descriptionEn ||
-    `Buy the ${bundle.nameEn} bundle from Noor Nursery Pakistan. Fixed set price with COD and JazzCash.`;
+    `Buy the ${bundle.nameEn} bundle from Noor Nursery Pakistan. Fixed set price with JazzCash, plus COD in Karachi.`;
   const image = bundle.image || DEFAULT_OG_IMAGE;
   const path = `/bundles/${slug}`;
 

@@ -307,7 +307,7 @@ export function ProductDetail({ product, related, suggestedBundles = [] }) {
                   48-hr live guarantee
                 </span>
               ) : null}
-              <span>Cash on Delivery available</span>
+              <span>Cash on Delivery in Karachi</span>
             </div>
           </div>
         </div>

@@ -34,8 +34,8 @@ export const FAQ_BASE = [
     a: "We offer an absolute 100% Live Arrival Guarantee. Simply snap a quick photo of the damaged plant within 48 hours of parcel delivery and WhatsApp it to us. We will immediately dispatch a fresh replacement or issue a full refund without questions.",
   },
   {
-    q: "Do you offer Cash on Delivery (COD) in Karachi, Islamabad & other cities?",
-    a: "Yes! Cash on Delivery is available across 50+ Pakistani cities including Lahore, Karachi, Rawalpindi, Islamabad, Faisalabad, Multan, Peshawar, and Sialkot. You inspect the sealed package and pay the courier directly. JazzCash (Send Money + TID) is also available when enabled in checkout.",
+    q: "Do you offer Cash on Delivery (COD)?",
+    a: "Cash on Delivery is available in Karachi only: you inspect the sealed package and pay the courier directly. Orders to all other cities are paid online by JazzCash (Send Money + TID), which Karachi customers can use too.",
   },
   {
     q: "Can I track my order in real time with the courier?",

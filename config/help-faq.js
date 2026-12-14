@@ -22,18 +22,18 @@ export const HELP_FAQ = [
     questionEn: "Which payment methods are available?",
     questionUr: "ادائیگی کے کون سے طریقے دستیاب ہیں؟",
     answerEn:
-      "We accept Cash on Delivery and JazzCash. For JazzCash, send the order total via Send Money and submit the TID / TrxID — we ship only after verifying the transfer in our account.",
+      "We accept JazzCash in all cities and Cash on Delivery in Karachi only. For JazzCash, send the order total via Send Money and submit the TID / TrxID — we ship only after verifying the transfer in our account.",
     answerUr:
-      "ہم کیش آن ڈیلیوری اور جاز کیش قبول کرتے ہیں۔ جاز کیش سے رقم بھیج کر TID جمع کرائیں، ہماری تصدیق کے بعد آرڈر بھیجا جاتا ہے۔",
+      "ہم تمام شہروں میں جاز کیش اور صرف کراچی میں کیش آن ڈیلیوری قبول کرتے ہیں۔ جاز کیش سے رقم بھیج کر TID جمع کرائیں، ہماری تصدیق کے بعد آرڈر بھیجا جاتا ہے۔",
   },
   {
     id: "cod",
     questionEn: "Do you offer Cash on Delivery?",
     questionUr: "کیا کیش آن ڈیلیوری دستیاب ہے؟",
     answerEn:
-      "Yes! COD is available across 50+ Pakistani cities including Lahore, Karachi, Islamabad, and more. Pay the courier when your plants arrive.",
+      "COD is available in Karachi only. Pay the courier when your plants arrive. All other cities pay online by JazzCash.",
     answerUr:
-      "جی ہاں! 50+ شہروں میں کیش آن ڈیلیوری دستیاب ہے۔ پودے پہنچنے پر کورئیر کو ادائیگی کریں۔",
+      "کیش آن ڈیلیوری صرف کراچی میں دستیاب ہے۔ پودے پہنچنے پر کورئیر کو ادائیگی کریں۔ دیگر تمام شہروں کے لیے جاز کیش سے آن لائن ادائیگی کریں۔",
   },
   {
     id: "delivery-time",

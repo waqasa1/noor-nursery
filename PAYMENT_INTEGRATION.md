@@ -4,7 +4,7 @@
 
 Checkout offers two methods:
 
-1. **Cash on Delivery (COD)** — always available
+1. **Cash on Delivery (COD)** — Karachi only
 2. **JazzCash Send Money (manual)** — shown when a JazzCash wallet is configured in Admin → Settings
 
 There is no merchant gateway redirect.
@@ -13,6 +13,7 @@ There is no merchant gateway redirect.
 
 ## 1. Cash on Delivery
 
+- Offered only when the delivery city is Karachi (checked at checkout and on the server)
 - Order created with `paymentStatus: unpaid`, `orderStatus: pending`
 - Customer pays the courier on delivery
 
